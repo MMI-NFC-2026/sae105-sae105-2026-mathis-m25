@@ -1,0 +1,365 @@
+/* ========================================
+   POLICES GOOGLE FONTS
+======================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700&family=Newsreader:opsz,wght@6..72,800&display=swap');
+
+/* ========================================
+   1. VARIABLES GLOBALES
+======================================== */
+
+:root {
+    /* Couleurs */
+    --couleur-fond: #F8F6F1;
+    --couleur-texte: #1C1B19;
+    --couleur-accent: #8E1B1B;
+    --couleur-survol: #F0DCD6;
+    --couleur-secondaire: #57534C;
+    --couleur-bordure: #D6D0C4;
+
+    /* Typographies */
+    --police-titres: "Newsreader", serif;
+    --police-texte: "Libre Franklin", sans-serif;
+
+    /* Dimensions */
+    --largeur-contenu: 1200px;
+    --espace-section: 4rem;
+}
+
+/* ========================================
+   2. RÉINITIALISATION GLOBALE
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--couleur-fond);
+    color: var(--couleur-texte);
+    font-family: var(--police-texte);
+    line-height: 1.6;
+}
+
+/* ========================================
+   3. TITRES
+======================================== */
+
+h1,
+h2,
+h3 {
+    font-family: var(--police-titres);
+    font-weight: 800;
+    line-height: 1.15;
+}
+
+h1 {
+    font-size: 2.75rem;
+}
+
+h2 {
+    font-size: 2.25rem;
+}
+
+h3 {
+    font-size: 1.375rem;
+}
+
+/* ========================================
+   4. LIENS ET BOUTONS
+======================================== */
+
+a {
+    color: var(--couleur-accent);
+    text-decoration: none;
+}
+
+a:hover,
+a:focus-visible {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    font: inherit;
+}
+
+/* ========================================
+   5. STRUCTURE GÉNÉRALE
+======================================== */
+
+main {
+    width: min(100% - 2rem, var(--largeur-contenu));
+    margin-inline: auto;
+}
+
+section {
+    margin-block: var(--espace-section);
+}
+
+/* ========================================
+   6. EN-TÊTE ET NAVIGATION
+======================================== */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 2rem;
+    border-bottom: 1px solid var(--couleur-bordure);
+}
+
+.logo {
+    color: var(--couleur-texte);
+    font-family: var(--police-titres);
+    font-size: 1.75rem;
+    font-weight: 800;
+}
+
+header nav ul {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    list-style: none;
+}
+
+header nav a {
+    color: var(--couleur-texte);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+/* ========================================
+   7. PIED DE PAGE
+======================================== */
+
+footer {
+    margin-top: 5rem;
+    padding: 3rem 2rem;
+    background-color: var(--couleur-texte);
+    color: var(--couleur-fond);
+}
+
+footer p {
+    margin-bottom: 0.5rem;
+}
+
+footer nav {
+    margin-block: 1.5rem;
+}
+
+footer nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    list-style: none;
+}
+
+footer nav a {
+    color: var(--couleur-fond);
+}
+
+footer nav a:hover,
+footer nav a:focus-visible {
+    color: var(--couleur-survol);
+}
+
+/* ========================================
+   8. PAGE D'ACCUEIL — INTRODUCTION
+======================================== */
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 3rem;
+}
+
+.hero img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    max-height: 500px;
+    object-fit: cover;
+}
+
+.hero h1 {
+    margin-block: 1rem;
+}
+
+.hero p {
+    margin-bottom: 1.5rem;
+}
+
+.hero > a {
+    display: inline-block;
+    padding: 0.9rem 1.5rem;
+    background-color: var(--couleur-accent);
+    color: var(--couleur-fond);
+    font-weight: 600;
+}
+
+/* ========================================
+   9. PAGE D'ACCUEIL — PROCHAINS ATELIERS
+======================================== */
+
+.ateliers > h2 {
+    margin-bottom: 1rem;
+}
+
+.ateliers > p {
+    margin-bottom: 2rem;
+    color: var(--couleur-secondaire);
+}
+
+.cartes-ateliers {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.carte-atelier {
+    border: 1px solid var(--couleur-bordure);
+    background-color: #FFFFFF;
+}
+
+.carte-atelier img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.carte-atelier p,
+.carte-atelier h3,
+.carte-atelier h2,
+.carte-atelier a {
+    margin: 0.75rem 1rem;
+}
+
+.carte-atelier h3,
+.carte-atelier h2 {
+    font-size: 1.375rem;
+}
+
+/* ========================================
+   10. PAGE D'ACCUEIL — FONCTIONNEMENT
+======================================== */
+
+.fonctionnement > h2 {
+    margin-bottom: 2rem;
+}
+
+.fonctionnement ol {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    list-style-position: inside;
+}
+
+.fonctionnement li {
+    padding: 1.5rem;
+    border: 1px solid var(--couleur-bordure);
+}
+
+.fonctionnement h3 {
+    margin-block: 1rem;
+}
+
+.fonctionnement li p {
+    color: var(--couleur-secondaire);
+}
+
+/* ========================================
+   11. PAGE D'ACCUEIL — TÉMOIGNAGE
+======================================== */
+
+.temoignage {
+    padding: 3rem;
+    background-color: var(--couleur-survol);
+}
+
+.temoignage blockquote {
+    max-width: 800px;
+    margin-inline: auto;
+    text-align: center;
+}
+
+.temoignage blockquote p {
+    font-family: var(--police-titres);
+    font-size: 1.75rem;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.temoignage blockquote footer {
+    margin-top: 1.5rem;
+    padding: 0;
+    background: none;
+    color: var(--couleur-secondaire);
+    font-size: 0.9rem;
+}
+
+/* ========================================
+   12. PAGE D'ACCUEIL — ADHÉSION
+======================================== */
+
+.adhesion {
+    padding: 3rem;
+    background-color: var(--couleur-texte);
+    color: var(--couleur-fond);
+    text-align: center;
+}
+
+.adhesion h2 {
+    margin-bottom: 1rem;
+}
+
+.adhesion p {
+    max-width: 700px;
+    margin: 0 auto 2rem;
+}
+
+.adhesion a {
+    display: inline-block;
+    padding: 0.9rem 1.5rem;
+    background-color: var(--couleur-fond);
+    color: var(--couleur-accent);
+    font-weight: 700;
+}
+
+/* ========================================
+   13. CARTES D'ATELIERS — CONTENU
+======================================== */
+
+.carte-atelier {
+    overflow: hidden;
+}
+
+.carte-atelier img {
+    display: block;
+}
+
+.carte-atelier h2,
+.carte-atelier h3 {
+    margin-top: 1rem;
+}
+
+.carte-atelier p {
+    color: var(--couleur-secondaire);
+    font-size: 0.9rem;
+}
+
+.carte-atelier a {
+    display: inline-block;
+    margin-bottom: 1rem;
+    font-weight: 600;
+}

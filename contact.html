@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact et adhésion — Clé de 15</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">Clé de 15</a>
+
+        <nav aria-label="Navigation principale">
+            <ul>
+                <li><a href="ateliers.html">Les ateliers</a></li>
+                <li><a href="association.html">L’association</a></li>
+                <li><a href="contact.html">Contact et adhésion</a></li>
+                <li><a href="mentions-legales.html">Mentions légales</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="presentation-contact">
+            <p class="fil-ariane">
+                <a href="index.html">Accueil</a> / Contact et adhésion
+            </p>
+
+            <h1>Contact et adhésion</h1>
+
+            <p>Une question, une inscription, un vélo à donner ? Écrivez-nous : un bénévole vous répond sous 48 heures.</p>
+        </section>
+
+        <section class="formulaire-contact">
+            <h2>Écrivez-nous</h2>
+
+            <form action="#" method="post">
+                <div>
+                    <label for="nom">Nom</label>
+                    <input type="text" id="nom" name="nom" required>
+                </div>
+
+                <div>
+                    <label for="courriel">Courriel</label>
+                    <input type="email" id="courriel" name="courriel" required>
+                    <small>Pour vous répondre — jamais transmis.</small>
+                </div>
+
+                <div>
+                    <label for="telephone">Téléphone (facultatif)</label>
+                    <input type="tel" id="telephone" name="telephone">
+                </div>
+
+                <div>
+                    <label for="objet">Objet</label>
+                    <select id="objet" name="objet" required>
+                        <option value="">Choisir un objet</option>
+                        <option value="adhesion">Adhésion</option>
+                        <option value="inscription">Inscription à un atelier</option>
+                        <option value="don">Don de vélo</option>
+                        <option value="autre">Autre</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="6" required></textarea>
+                </div>
+
+                <div>
+                    <label>
+                        <input type="checkbox" name="consentement" required>
+                        J’accepte que mes données servent uniquement à traiter ma demande.
+                    </label>
+                </div>
+
+                <button type="submit">Envoyer le message</button>
+            </form>
+        </section>
+
+        <section class="coordonnees-contact">
+            <h2>Nous trouver</h2>
+
+            <p><strong>Adresse :</strong> 14 rue de la Côte, 25200 Montbéliard</p>
+
+            <p><strong>Horaires :</strong> mercredi 17 h – 20 h · samedi 9 h 30 – 12 h 30</p>
+
+            <p><strong>Courriel :</strong> <a href="mailto:bonjour@cle-de-15.fr">bonjour@cle-de-15.fr</a></p>
+
+            <p><strong>Téléphone :</strong> <a href="tel:0353010015">03 53 01 00 15</a></p>
+        </section>
+
+        <section class="plan-contact">
+            <h2>Où nous trouver ?</h2>
+
+            <img src="medias/plan-atelier.jpg" alt="Plan de localisation de l’atelier Clé de 15 à Montbéliard">
+        </section>
+    </main>
+
+    <footer>
+        <p>Clé de 15</p>
+        <p>Atelier vélo participatif</p>
+        <p>14 rue de la Côte, 25200 Montbéliard</p>
+        <p>mercredi 17 h – 20 h · samedi 9 h 30 – 12 h 30</p>
+        <p>Courriel : bonjour@cle-de-15.fr</p>
+        <p>Téléphone : 03 53 01 00 15</p>
+
+        <nav aria-label="Navigation de pied de page">
+            <ul>
+                <li><a href="ateliers.html">Les ateliers</a></li>
+                <li><a href="association.html">L’association</a></li>
+                <li><a href="contact.html">Contact et adhésion</a></li>
+                <li><a href="mentions-legales.html">Mentions légales</a></li>
+            </ul>
+        </nav>
+
+        <p>© 2027 Clé de 15 — association loi 1901</p>
+    </footer>
+
+</body>
+</html>
