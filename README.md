@@ -13,6 +13,6 @@
 - **Nom** : Mathis MICHEL
 - **Groupe** : Gr C1
 - **URL du site** :
-- **URL Figma** : https://www.figma.com/design/wyC5yZCb4v7IG9QcQWFL7e
+- **URL Figma** : https://www.figma.com/design/wyC5yZCb4v7IG9QcQWFL7e/SAE105-%C2%B7-Kit-1-%C2%B7-Cl%C3%A9-de-15-%C3%97-%C3%89ditorial-sobre?node-id=1-2&p=f&t=UFRcjKSXHJz1m0JP-0
 
 Les quatre champs sont obligatoires. Complète l’adresse de ton site dès ta première mise en ligne.
