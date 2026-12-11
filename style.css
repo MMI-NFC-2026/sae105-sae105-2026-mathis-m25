@@ -213,7 +213,7 @@ footer nav a:focus-visible {
     margin-bottom: 1.5rem;
 }
 
-.hero > a {
+.hero-contenu a {
     display: inline-block;
     padding: 0.9rem 1.5rem;
     background-color: var(--couleur-accent);
