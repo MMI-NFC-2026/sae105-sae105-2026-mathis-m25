@@ -48,7 +48,7 @@ body {
 }
 
 /* ========================================
-   3. TITRES
+   3a. TITRES
 ======================================== */
 
 h1,
@@ -69,6 +69,36 @@ h2 {
 
 h3 {
     font-size: 1.375rem;
+}
+
+/* ========================================
+3b. DÉFI CHARTE « ÉDITORIAL SOBRE »
+======================================== */
+
+h1,
+h2,
+h3 {
+    text-wrap: balance;
+}
+
+p {
+    hyphens: auto;
+}
+
+/* Lettrine sur le chapô des pages principales */
+.hero-contenu p:nth-of-type(2)::first-letter,
+.presentation-association > p:not(.fil-ariane)::first-letter,
+.fiche-atelier > p:not(.fil-ariane):not(.niveau)::first-letter,
+.liste-ateliers > p:not(.fil-ariane)::first-letter,
+.presentation-contact > p:not(.fil-ariane)::first-letter {
+    float: left;
+    initial-letter: 2;
+    margin-right: 0.6rem;
+    font-family: var(--police-titres);
+    font-size: 2.75rem;
+    font-weight: 800;
+    line-height: 0.9;
+    color: var(--couleur-accent);
 }
 
 /* ========================================
@@ -174,7 +204,7 @@ footer nav a:focus-visible {
 }
 
 /* ========================================
-   8. PAGE D'ACCUEIL — INTRODUCTION
+   8a. PAGE D'ACCUEIL — INTRODUCTION
 ======================================== */
 
 .hero {
@@ -216,6 +246,35 @@ footer nav a:focus-visible {
 .hero-contenu a {
     display: inline-block;
     padding: 0.9rem 1.5rem;
+    background-color: var(--couleur-accent);
+    color: var(--couleur-fond);
+    font-weight: 600;
+}
+
+/* ========================================
+8b. PAGE D'ACCUEIL — BOURSE AUX VÉLOS (ISSUE #2)
+======================================== */
+
+.bourse-velos {
+    padding: 2rem;
+    border: 1px solid var(--couleur-bordure);
+    border-left: 4px solid var(--couleur-accent);
+    background-color: #FFFFFF;
+}
+
+.bourse-velos h2 {
+    margin-bottom: 1rem;
+}
+
+.bourse-velos p {
+    margin-bottom: 0.75rem;
+    color: var(--couleur-secondaire);
+}
+
+.bourse-velos a {
+    display: inline-block;
+    margin-top: 0.75rem;
+    padding: 0.85rem 1.4rem;
     background-color: var(--couleur-accent);
     color: var(--couleur-fond);
     font-weight: 600;
@@ -987,5 +1046,231 @@ footer nav a:focus-visible {
 
     .informations-atelier {
         padding: 1.25rem;
+    }
+}
+
+/* ========================================
+37. PAGE 404 ET RECHERCHE
+======================================== */
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+}
+
+.page-404 {
+    max-width: 500px;
+    margin: 4rem auto;
+    text-align: center;
+}
+
+.page-404 h1 {
+    font-size: 4rem;
+    color: var(--couleur-accent);
+    margin-bottom: 1rem;
+}
+
+.page-404 p {
+    margin-bottom: 2rem;
+    color: var(--couleur-secondaire);
+}
+
+.recherche-404 {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.recherche-404 input {
+    width: 100%;
+    padding: 0.85rem;
+    border: 1px solid var(--couleur-bordure);
+    background-color: #FFFFFF;
+    font: inherit;
+}
+
+.recherche-404 button {
+    padding: 0.9rem 1.5rem;
+    background-color: var(--couleur-accent);
+    color: var(--couleur-fond);
+    font-weight: 600;
+}
+
+.bouton-retour {
+    display: block;
+    padding: 0.9rem 1.5rem;
+    border: 1px solid var(--couleur-texte);
+    color: var(--couleur-texte);
+    font-weight: 600;
+}
+
+.menu-toggle {
+    display: none;
+    padding: 0.5rem 0.9rem;
+    border: 1px solid var(--couleur-bordure);
+    background-color: #FFFFFF;
+    color: var(--couleur-texte);
+    font-weight: 600;
+}
+
+.menu-toggle:focus-visible {
+    outline: 2px solid var(--couleur-accent);
+    outline-offset: 2px;
+}
+
+body.menu-ouvert {
+    overflow: hidden;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .menu-toggle {
+        display: inline-block;
+    }
+
+    header nav {
+        width: 100%;
+        max-height: 0;
+        overflow: hidden;
+        opacity: 0;
+        transition: max-height 0.3s ease, opacity 0.25s ease;
+    }
+
+    header nav.is-open {
+        max-height: 320px;
+        opacity: 1;
+        padding-top: 0.75rem;
+    }
+
+    header nav ul {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+}
+
+/* ========================================
+38. AGRANDISSEMENT PHOTOS FICHES (ISSUE #3)
+======================================== */
+
+body.lightbox-ouverte {
+    overflow: hidden;
+}
+
+.lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+    background-color: rgba(28, 27, 25, 0.9);
+}
+
+.lightbox[hidden] {
+    display: none;
+}
+
+.lightbox__boite {
+    width: min(100%, 720px);
+    padding: 1.25rem;
+    background-color: var(--couleur-fond);
+    color: var(--couleur-texte);
+    border: 1px solid var(--couleur-bordure);
+}
+
+.lightbox__fermer {
+    display: block;
+    margin-left: auto;
+    margin-bottom: 1rem;
+    padding: 0.5rem 1rem;
+    background-color: var(--couleur-texte);
+    color: var(--couleur-fond);
+    font-weight: 600;
+}
+
+.lightbox__image {
+    display: block;
+    width: 100%;
+    max-height: 60vh;
+    object-fit: contain;
+    background-color: #1C1B19;
+}
+
+.lightbox__legende {
+    margin-top: 0.75rem;
+    color: var(--couleur-secondaire);
+    font-size: 0.95rem;
+}
+
+.lightbox__actions {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-top: 1.25rem;
+}
+
+.lightbox__prec,
+.lightbox__suiv {
+    padding: 0.75rem 1.25rem;
+    background-color: var(--couleur-accent);
+    color: var(--couleur-fond);
+    font-weight: 600;
+}
+
+/* ========================================
+39. CARROUSEL ACCUEIL (R112)
+======================================== */
+
+.carrousel-controles {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .carrousel-controles {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        margin-block: 1rem 1.5rem;
+    }
+
+    .carrousel-btn {
+        padding: 0.7rem 1.1rem;
+        border: 1px solid var(--couleur-texte);
+        background-color: #FFFFFF;
+        color: var(--couleur-texte);
+        font-weight: 600;
+    }
+
+    .carrousel-btn:focus-visible {
+        outline: 2px solid var(--couleur-accent);
+        outline-offset: 2px;
+    }
+
+    .carrousel-compteur {
+        color: var(--couleur-secondaire);
+        font-size: 0.9rem;
+        font-weight: 600;
+    }
+
+    .ateliers > a {
+        display: inline-block;
+        padding: 0.85rem 1.4rem;
+        background-color: var(--couleur-accent);
+        color: var(--couleur-fond);
+        font-weight: 600;
     }
 }
